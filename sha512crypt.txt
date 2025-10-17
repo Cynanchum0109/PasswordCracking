@@ -1,0 +1,9 @@
+bluebear:$6$d55w24qGVlMBQJG/$rEXS8UcATtRlNY98eAeRh3NIs/R7sIitBQE70RGZ3tHQb3fyTfLBu3YsAff4JxEgPOb5a.LhI5LKSQnRre4o0.:1009:1009:,,,:/home/bluebear:/bin/bash
+cozybear:$6$FUMokUdAJ8FLxmlF$LJGYraYr.8S.c/WQvp6/W8nvgAtc016YAYy47uYBX1OB06Cp.oEGXPF4xBcB9RGUCA6o2Wb.WZXaTGMZfZ1ce0:1010:1010:,,,:/home/cozybear:/bin/bash
+polarbear:$6$wAu4M5JUgPtBEzjH$ZAAl0Flf7Lh0kSPWoAh5xfH2CJUf/vkjir/mTrK2igFhFcIOe3kvcINwm6N9RNskdrIoNeRSkHbBpU2e5TgCU0:1011:1011:,,,:/home/polarbear:/bin/bash
+teddybear:$6$zNXBz3PGsEtgzbUQ$Wln4SqgzSTm68o30WO2vxZjU7.1rk3nJyx4YciX.MjdWigZjL1qUEbIdUAC3laQQ46N.0vdcvsIR4wF6NATes0:1012:1012:,,,:/home/teddybear:/bin/bash
+carebear:$6$Jycq90RjBRn4DvCm$lqvaxqhUBuwpTZz.ktF6CweYuqDatK/i2pOBdPv1eSY9g6J6pZ6DmgwIX/XKU8cjkJu/ZjyfoY0UTeFyzI7Yw0:1013:1013:,,,:/home/carebear:/bin/bash
+blackbear:$6$nB/ImWwymEvwoP99$ekUYg8X9hs584aC/KgMPKQJPYScN64jw4OgolYpsfUDeJnCGxU/HypILLRq8jjeDf1k6bZ/HNTJfFMvunXaF0.:1014:1014:,,,:/home/blackbear:/bin/bash
+fancybear:$6$Q0iz1ANEuRFprN7B$m7Z62ExHMP1SPk2abUMBUcE2y642zS4bH5vZnMA3/quKoh5TM.6JUZYVM98Ezi7BbQRu0hg4D6AAsyyQpKFoL.:1015:1015:,,,:/home/fancybear:/bin/bash
+brotherbear:$6$Ll02FrqPcpTww5OX$s468xQQbQUwdIxHZLO2yN7IwvyRgzE7rzA6DoAFudBJOJLGYZIcvuwYvLZynMMCCTCjvbj2xX5HU8SJV9X/Z..:1016:1016:,,,:/home/brotherbear:/bin/bash
+

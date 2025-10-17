@@ -1,0 +1,9 @@
+sisterbear:$1$iEcFTL6M$RTumDIDmychTYRHJ.ygEq1:1001:1001:,,,:/home/sisterbear:/bin/bash
+grizzlybear:$1$88X4UZvI$SCbsi8PonbB.gGWu91Y8./:1002:1002:,,,:/home/grizzlybear:/bin/bash
+jackbear:$1$HO4DbQAJ$RGrox1qHrg3g7S.qrVTZH.:1003:1003:,,,:/home/jackbear:/bin/bash
+pandabear:$1$vuh8yquQ$A4hX.A8etK8UprPyBYx5i0:1004:104:,,,:/home/pandabear:/bin/bash
+yogibear:$1$gpmCs1g1$tuCYH.O1sS8fUi0n.9xiq/:1005:1005:,,,:/home/yogibear:/bin/bash
+mamabear:$1$XOLx.YW2$3XBm98bNuNC9waeddr0.F0:1006:1006:,,,:/home/mamabear:/bin/bash
+barneybear:$1$tp.mBH3K$M41MknsTQWGIPhFGFsqOX.:1007:1007:,,,:/home/barneybear:/bin/bash
+papabear:$1$Azr7Lpdk$piLgBgI1P2fYLQaIUrEyQ.:1008:1008:,,,:/home/papabear:/bin/bash
+
